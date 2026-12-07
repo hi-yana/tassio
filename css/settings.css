@@ -1,0 +1,123 @@
+/* Copyright (c) 2025 Yana (https://yanavix.com/). Licensed under the MIT License. See LICENSE. */
+/* === Settings Modal === */
+.settings-modal {
+  max-width: 480px;
+  max-height: 85vh;
+}
+
+/* === Settings Sections === */
+.settings-section {
+  padding-bottom: var(--space-5);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.settings-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.settings-section-title {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-3);
+}
+
+.settings-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.settings-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* === Theme Options (3-button toggle) === */
+.theme-options {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.theme-option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: 38px;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.theme-option:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+}
+
+.theme-option.active {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-subtle);
+}
+
+
+
+
+
+/* === Data Actions === */
+.data-actions {
+  gap: var(--space-2);
+}
+
+.data-actions .btn {
+  width: 100%;
+}
+
+/* === About Info === */
+.about-info {
+  gap: 0;
+}
+
+.about-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) 0;
+}
+
+.about-row+.about-row {
+  border-top: 1px solid var(--border-secondary);
+}
+
+.about-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-tertiary);
+}
+
+.about-value {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.about-link {
+  color: var(--accent);
+  transition: opacity var(--transition-fast);
+}
+
+.about-link:hover {
+  opacity: 0.8;
+}

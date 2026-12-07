@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependencies / tooling
+node_modules/
+dist/
+
+# Build artifacts — do NOT commit
+*.crx
+*.zip
+*.log
+.env
+
+# Extension signing key — NEVER commit this
+*.pem
+*.p12
+*.pfx
+key.pem
+
+# Internal notes — kept local, never published
+TASKS.md

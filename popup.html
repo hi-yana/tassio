@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2025 Yana (https://yanavix.com/). Licensed under the MIT License. See LICENSE. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Save Page — TASSIO</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="popup.css">
+  <script src="js/theme-boot.js"></script>
+</head>
+<body>
+  <div id="popup">
+
+    <!-- Form State -->
+    <div id="formState" class="popup-state">
+      <div class="popup-header">
+        <img src="icons/logo.svg" width="20" height="20" alt="TASSIO" class="popup-logo-img">
+        <h1 class="popup-title">Save Current Page</h1>
+      </div>
+
+      <!-- Page preview -->
+      <div class="page-preview" id="pagePreview">
+        <img class="page-favicon" id="pageFavicon" alt="" referrerpolicy="no-referrer">
+        <div class="page-preview-info">
+          <div class="page-preview-title" id="pagePreviewTitle"></div>
+          <div class="page-preview-url" id="pagePreviewUrl"></div>
+        </div>
+      </div>
+
+      <!-- Form fields -->
+      <div class="popup-form">
+        <div class="field">
+          <label class="field-label" for="inputTitle">Title</label>
+          <input type="text" id="inputTitle" class="field-input" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label class="field-label" for="inputUrl">URL</label>
+          <input type="url" id="inputUrl" class="field-input" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label class="field-label" for="selectBoard">Board</label>
+          <div class="select-wrapper">
+            <select id="selectBoard" class="field-select"></select>
+            <svg class="select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <button class="popup-btn popup-btn-primary" id="saveBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        Save
+      </button>
+    </div>
+
+    <!-- Success State -->
+    <div id="successState" class="popup-state" hidden>
+      <div class="state-icon success-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <h2 class="state-title">Saved Successfully</h2>
+      <p class="state-subtitle">Saved to:</p>
+      <div class="state-board-name" id="savedBoardName"></div>
+      <button class="popup-btn popup-btn-secondary" id="openDashboardBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+          <rect x="14" y="14" width="7" height="7" rx="1"/>
+        </svg>
+        Open Dashboard
+      </button>
+    </div>
+
+    <!-- Duplicate State -->
+    <div id="duplicateState" class="popup-state" hidden>
+      <div class="state-icon duplicate-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" y1="8" x2="12" y2="12"/>
+          <line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+      </div>
+      <h2 class="state-title">Already Saved</h2>
+      <p class="state-subtitle">This page is already in:</p>
+      <div class="state-board-name" id="duplicateBoardName"></div>
+      <div class="state-actions">
+        <button class="popup-btn popup-btn-secondary" id="saveAnywayBtn">Save Anyway</button>
+        <button class="popup-btn popup-btn-ghost" id="cancelDuplicateBtn">Cancel</button>
+      </div>
+    </div>
+
+    <!-- Empty State (no boards) -->
+    <div id="emptyState" class="popup-state" hidden>
+      <div class="state-icon empty-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <line x1="12" y1="8" x2="12" y2="16"/>
+          <line x1="8" y1="12" x2="16" y2="12"/>
+        </svg>
+      </div>
+      <h2 class="state-title">No Boards Yet</h2>
+      <p class="state-subtitle">Create your first board to start saving pages.</p>
+      <button class="popup-btn popup-btn-primary" id="createFirstBoardBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/>
+          <line x1="5" y1="12" x2="19" y2="12"/>
+        </svg>
+        Create Board
+      </button>
+    </div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
