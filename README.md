@@ -1,168 +1,330 @@
-# Tassio - Tab Source Organizer
 
-> Turn your Chrome New Tab into a clean, visual Kanban board for organizing the links that matter.
+# Tassio — Visual Bookmark Manager & Browser Workspace
 
-**Why "TASSIO"?** It is an acronym for what it does best:
-**T**ab · **A**rrange · **S**leek · **S**ave · **I**nstant · **O**rganizer.
+> Your browser. Your workspace.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-open%20source-brightgreen.svg)
 
-TASSIO replaces your New Tab with a fast, private dashboard for the links you
-actually care about. Group them into boards, drag them around, save the page you
-are reading in one click, and find anything in seconds. Everything runs locally
-on your device.
+**Less clutter. More focus.**
+
+Tassio transforms your browser's new tab into a clean, visual workspace for the websites, resources, and tools you use every day.
+
+Organize your bookmarks into boards, save pages directly from your browser, and find what you need in seconds — without navigating endless bookmark folders or keeping unnecessary tabs open.
+
+Free, open source, and no account required.
+
+[Website](https://yanavix.com/resources/tassio/) · [Download](https://github.com/hi-yana/tassio/archive/refs/heads/main.zip) · [Report an Issue](https://github.com/hi-yana/tassio/issues) · [Support the Project](https://saweria.co/yanavix)
+
+## Why Tassio?
+
+Your browser should help you focus, not add to the clutter.
+
+Traditional bookmark folders can become difficult to navigate. Open tabs pile up, useful resources get buried, and finding the right website takes longer than it should.
+
+Tassio brings your digital essentials into one organized workspace, accessible every time you open a new tab.
+
+### The Meaning Behind Tassio
+
+Tassio stands for:
+
+**T**ab · **A**rrange · **S**leek · **S**ave · **I**nstant · **O**rganizer.
+
+Built around simplicity, organization, and everyday productivity.
 
 ## Features
 
-- **Visual Kanban boards** - organize links into custom boards and reorder them with drag and drop.
-- **Board color accents** - auto-generated color stripes per board, or pick your own from the header palette.
-- **Quick save popup** - save the page you are on straight into any board from the Chrome toolbar.
-- **Instant search** - find any link or domain across all boards, with full keyboard navigation.
-- **Letter avatars** - a consistent, color-coded fallback icon for links without a favicon.
-- **Light, Dark, System** - clean monochromatic themes that follow your preference.
-- **1-click bookmark import** - bring your existing Chrome bookmark folders into boards.
-- **Backup and restore** - export and import your whole setup as a JSON file.
-- **Offline-friendly** - uses your system font, no remote scripts, no build step.
+### Visual Workspace
+
+Organize websites, tools, and resources into customizable Kanban-style boards. Rearrange your links with intuitive drag-and-drop controls.
+
+### Quick Save
+
+Save your current webpage directly from the browser toolbar into any board. No copying and pasting URLs.
+
+### Instant Search
+
+Find saved websites by title or domain across all boards, with keyboard navigation for a faster workflow.
+
+### Bookmark Import
+
+Bring your existing browser bookmark folders into Tassio without removing your original bookmarks.
+
+### Personalization
+
+Make your workspace your own with customizable board colors, color-coded letter avatars, and Light, Dark, or System themes.
+
+### Backup & Restore
+
+Export your entire workspace as a JSON file and restore it whenever needed.
+
+### Local-First Experience
+
+Your boards and settings are stored locally in your browser. No account, cloud subscription, or remote database required.
+
+### Offline-Friendly
+
+Access and organize your saved links even without an internet connection. Opening external websites still requires connectivity.
+
+## Who Is Tassio For?
+
+Tassio is designed for anyone who spends a significant part of their day in a browser.
+
+- **Developers** — organize documentation, repositories, and development tools.
+- **Designers** — manage references, inspiration, and creative resources.
+- **Digital Marketers** — organize analytics, campaigns, and marketing tools.
+- **Project Managers** — keep project resources and dashboards within reach.
+- **Freelancers** — separate client projects and everyday workflows.
+- **Students & Researchers** — organize learning materials and research references.
+
+One browser. Your own workspace.
+
+## Browser Compatibility
+
+| Browser | Supported |
+|---|---|
+| Google Chrome | Yes |
+| Microsoft Edge | Yes |
+| Brave | Yes |
+| Chromium | Yes |
+
+**Minimum requirement:** Chromium 102 or later.
 
 ## Installation
 
-TASSIO is distributed as source. There is nothing to compile: the folder itself
-*is* the extension. Install it with **Load unpacked** in Chrome (or any
-Chromium browser such as Edge, Brave, or Chromium).
+Tassio runs directly from its source files. No compilation, dependencies, or build process required.
 
-**Requirements:** Chrome 102+ or any recent Chromium-based browser. TASSIO is
-not on the Chrome Web Store - you install it directly from this repository.
+Tassio is currently installed manually through your browser's extension manager.
 
-> The folder you load must be the one that contains `manifest.json`.
+### Option A — Download ZIP
 
-### Option A - Download ZIP (easiest, no tools)
+Recommended for most users.
 
-1. On the GitHub repo page, click **Code**, then **Download ZIP**.
-2. **Extract** the archive to a permanent folder, for example `Documents\tassio`.
-   Do not run it from inside the ZIP.
-3. Open `chrome://extensions`.
-4. Turn on **Developer mode** (top-right toggle).
-5. Click **Load unpacked** and select the folder that contains `manifest.json`.
-6. Open a new tab and TASSIO is live. Optionally pin its icon from the puzzle menu.
+1. Open the [Tassio GitHub repository](https://github.com/hi-yana/tassio).
+2. Click **Code → Download ZIP**.
+3. Extract the ZIP file into a permanent folder, such as `Documents/tassio`.
+4. Open your browser's extension manager.
+5. Enable **Developer mode**.
+6. Click **Load unpacked**.
+7. Select the extracted folder containing `manifest.json`.
+8. Open a new tab to start using Tassio.
 
-### Option B - Git clone (for developers)
+Optionally, pin the Tassio extension to your browser toolbar for quick access.
+
+> Keep the extracted folder in a permanent location. Moving or deleting it may prevent the extension from loading.
+
+### Extension Manager URLs
+
+| Browser | URL |
+|---|---|
+| Chrome | `chrome://extensions` |
+| Edge | `edge://extensions` |
+| Brave | `brave://extensions` |
+| Chromium | `chrome://extensions` |
+
+### Option B — Git Clone
+
+Recommended for developers.
 
 ```bash
 git clone https://github.com/hi-yana/tassio.git
 ```
 
-Then open `chrome://extensions`, enable **Developer mode**, click
-**Load unpacked**, and pick the cloned folder.
+Open your browser's extension manager, enable **Developer mode**, click **Load unpacked**, and select the cloned directory containing `manifest.json`.
 
-## Updating
+No additional setup is required.
 
-- **ZIP users**: download the latest ZIP, extract it over the old folder, then
-  click the **refresh** icon on the TASSIO card in `chrome://extensions`.
-- **Git users**: run `git pull` in the repo, then refresh the card the same way.
+## Getting Started
 
-Your boards and settings are stored in Chrome, so updating never wipes your data.
+Your workspace starts empty, giving you complete control over how you organize it.
 
-## Releasing (maintainers)
+1. Open a new browser tab.
+2. Create and customize your boards.
+3. Add websites using the **+** button or the toolbar popup.
+4. Drag and drop links to organize your workspace.
+5. Use search to quickly access your saved resources.
 
-Every release keeps `manifest.json` and `version.json` in lockstep so the in-app
-update hint stays accurate. Use the helper script instead of editing versions by
-hand:
+You can also import your existing bookmarks to get started faster.
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `↑` / `↓` | Navigate search results |
+| `Enter` | Open selected result or confirm a dialog |
+| `Esc` | Close search or dialogs |
+| `Shift` + Right-click | Open the browser's default context menu |
+
+## Updating Tassio
+
+### ZIP Installation
+
+1. Download the latest version from GitHub.
+2. Extract the files into your existing Tassio folder.
+3. Open your browser's extension manager.
+4. Click the refresh icon on the Tassio extension card.
+
+### Git Installation
+
+Navigate to your Tassio directory and run:
 
 ```bash
-node scripts/release.js 1.1 --dry-run   # preview the plan, change nothing
-node scripts/release.js 1.1             # bump, commit, tag v1.1, push
+git pull
 ```
 
-The script validates the version, refuses to run on a dirty tree or the wrong
-branch, bumps both files, commits `Release v1.1`, tags `v1.1`, and pushes. Then
-create the matching GitHub release so the Settings → About hint can link to it.
+Then refresh the extension from your browser's extension manager.
 
-## Usage
+Your workspace data is stored separately from the extension files. Updating the existing installation should preserve your boards and settings.
 
-1. Open a new tab to see your boards.
-2. Click a board header to rename it, or use the palette icon to set a color.
-3. Add a link with the **+** button on a board, or save the current page from the
-   toolbar popup.
-4. Press the search shortcut to jump to any link instantly.
+Export a JSON backup before updating as an additional precaution.
 
-### Keyboard shortcuts
+## Privacy
 
-- `Down` / `Up` - move through search results.
-- `Enter` - open the selected result, or confirm a dialog.
-- `Esc` - close dialogs and search.
-- `Shift` + right-click - open the browser's default context menu.
+Tassio is built with a local-first approach.
 
-## Security & Privacy
+- No account or registration required.
+- Boards and preferences are stored locally using `chrome.storage.local`.
+- No Tassio server stores your workspace data.
+- Bookmark access is requested only when using the import feature.
+- Website icons may be retrieved through Google's favicon service.
+- Version information is checked through GitHub, at most once per day.
 
-- **Manifest V3** with a strict Content Security Policy (`script-src 'self'`);
-  no remote or inline scripts.
-- **URL sanitising** - only `http` and `https` links are accepted, so
-  `javascript:`, `data:`, and `file:` URLs can never be stored or injected.
-- **DOM-safe rendering** - your content is written through text nodes and DOM
-  APIs, never as raw HTML.
-- **Local data only** - boards and settings live in `chrome.storage.local` and
-  are never uploaded. Favicons are resolved through Google's public favicon
-  service, which means a request to `google.com` is made for links with no
-  cached icon.
-- **Quiet update check** - at most once a day, TASSIO fetches a tiny
-  `version.json` from `raw.githubusercontent.com` to see whether a newer release
-  exists. Nothing about you or your data is sent; the result only shows up in
-  **Settings → About**.
-- **Least privilege** - the extension requests only `storage` and `activeTab`,
-  plus host access to `raw.githubusercontent.com` for the version check. Access
-  to your bookmarks is optional and requested only when you run the bookmark
-  import.
+Your workspace stays in your browser.
 
-## Troubleshooting
+## Technical Overview
 
-- **The extension disappeared.** You moved or deleted its folder. Load it again
-  from its new location with **Load unpacked**.
-- **Chrome warns about developer-mode extensions.** That is expected for
-  extensions installed outside the Chrome Web Store. Dismiss the prompt.
-- **Changes did not apply after an update.** Click the refresh icon on the
-  TASSIO card in `chrome://extensions`.
+Tassio is built with native web technologies to keep the extension lightweight and straightforward.
+
+- Manifest V3
+- Vanilla JavaScript
+- HTML5
+- Modular CSS
+- Chrome Extension APIs
+- Local browser storage
+- No remote scripts
+- No build process
+
+The extension uses a restrictive Content Security Policy, HTTP/HTTPS URL validation, and DOM-safe rendering.
 
 ## Project Structure
 
-```
+```text
 tassio/
-├── manifest.json      Manifest V3 definition
-├── tassio.html        New Tab dashboard
-├── popup.html         Quick-save popup markup
-├── popup.js           Quick-save popup logic
-├── popup.css          Quick-save popup styles
-├── js/                ES modules (state, storage, board, dragdrop, ...)
-├── css/               Modular stylesheets and design tokens
-├── icons/             Extension icons and logo
-├── LICENSE            MIT License
-├── NOTICE             Attribution and trademark notice
-├── version.json       Latest released version (used by the update check)
+├── manifest.json
+├── tassio.html
+├── popup.html
+├── popup.js
+├── popup.css
+├── js/
+├── css/
+├── icons/
+├── scripts/
+├── LICENSE
+├── NOTICE
+├── version.json
 └── README.md
 ```
 
-## License
+| File / Directory | Purpose |
+|---|---|
+| `manifest.json` | Extension configuration |
+| `tassio.html` | New tab workspace |
+| `popup.html` | Quick-save interface |
+| `popup.js` | Quick-save functionality |
+| `popup.css` | Quick-save styles |
+| `js/` | Application modules |
+| `css/` | Stylesheets and design tokens |
+| `icons/` | Extension icons and branding |
+| `scripts/` | Development and release utilities |
+| `version.json` | Release version information |
+| `LICENSE` | MIT License |
+| `NOTICE` | Attribution and branding notice |
 
-TASSIO is **open source**, released under the **[MIT License](LICENSE)**. See
-also [`NOTICE`](NOTICE).
+## Release Management
 
-- You are free to use, copy, modify, merge, publish, distribute, sublicense,
-  and/or sell copies of TASSIO.
-- Keep the copyright notice and the license text in all copies or substantial
-  portions of the software, and credit the original author.
+For maintainers, Tassio includes a release helper that keeps `manifest.json` and `version.json` synchronized.
 
-The **TASSIO** name and logo are the author's trademarks and are not covered by
-the MIT License. Please don't use them in a way that suggests endorsement or
-presents a fork as the original project.
+Preview a release:
+
+```bash
+node scripts/release.js 1.1 --dry-run
+```
+
+Create a release:
+
+```bash
+node scripts/release.js 1.1
+```
+
+The release script handles version validation, version updates, commits, Git tags, and pushing changes.
+
+Afterward, create the corresponding GitHub release so the in-app update notification can reference it.
+
+## Troubleshooting
+
+### Tassio no longer appears in my browser.
+
+Make sure the original extension folder has not been moved or deleted. If necessary, load the folder again using **Load unpacked**.
+
+### My browser displays a Developer mode warning.
+
+This is expected when installing extensions manually outside the Chrome Web Store.
+
+### Changes are not visible after updating.
+
+Open your browser's extension manager and click the refresh icon on the Tassio extension card.
+
+### Can I use Tassio alongside my existing bookmarks?
+
+Yes. Tassio works independently of your browser's native bookmark manager. Importing bookmarks does not remove the originals.
+
+### Does Tassio sync across devices?
+
+Not currently. Your workspace is stored locally. You can transfer your setup using the JSON export and import features.
 
 ## Contributing
 
-Issues and pull requests are welcome. Fork the repository, make your changes,
-and open a PR. Because TASSIO ships as source, you can test any change locally
-with **Load unpacked** in `chrome://extensions`.
+Feedback, bug reports, feature suggestions, and pull requests are welcome.
+
+If you would like to contribute:
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Test locally using **Load unpacked**.
+5. Submit a pull request.
+
+You can also share feedback through [GitHub Issues](https://github.com/hi-yana/tassio/issues).
+
+## Support the Project
+
+Tassio is an independent project built around a simple idea: making everyday browsing more organized.
+
+If Tassio improves your workflow, consider supporting its development.
+
+- Star this repository.
+- Share Tassio with others.
+- Submit feedback and suggestions.
+- [Support Tassio on Saweria](https://saweria.co/yanavix).
+
+Every contribution helps keep the project moving forward.
+
+## License
+
+Tassio is free and open source under the [MIT License](LICENSE).
+
+For attribution and branding information, see [NOTICE](NOTICE).
 
 ## Author
 
-Created by **Yana**
-Website: [https://yanavix.com/](https://yanavix.com/)
+Designed and developed by **Yana (@yanavix)**.
+
+- Website: [yanavix.com](https://yanavix.com/)
+- GitHub: [@hi-yana](https://github.com/hi-yana)
+
+---
+
+**Tassio — Your browser. Your workspace.**
+
+Less clutter. More focus.
